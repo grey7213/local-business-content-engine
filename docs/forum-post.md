@@ -194,9 +194,9 @@ Skill is valid!
 Skill 名称：`local-business-content-engine`
 
 公开仓库 / 压缩包链接：  
-（这里填写 GitHub、网盘或其他公开分享链接）
+https://github.com/grey7213/local-business-content-engine
 
-如果社区后续支持附件，我也会把完整 Skill 包补到评论区。
+仓库里包含 Skill 本体、样例 brief、生成脚本、demo 输出和投稿说明。
 
 ## 七、总结与思考
 
